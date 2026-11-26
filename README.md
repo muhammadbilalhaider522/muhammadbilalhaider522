@@ -2,7 +2,7 @@
 
 ###
 
-<p data-importer="text" align="left">My name is Muhammad Bilal Haider and I'm a Software Engineer and I from Okara</p>
+<p data-importer="text" align="left">I am Muhammad Bilal Haider (Bilal), a Software Engineering undergraduate at the University of Management and Technology (UMT), Lahore, focused on mobile application development and applied artificial intelligence. I enjoy turning real-world problems into clean, functional software—from building Flutter and Android apps like HostelMate and SN clinic  many more...  tools to exploring Python, FastAPI, React Native, and LLM-powered workflows. Alongside software engineering, I also create digital assets, branding visuals, and planners, and I value clear, modular code and continuous learning.</p>
 
 ###
 
@@ -10,7 +10,7 @@
 
 ###
 
-<h2 data-importer="text" align="left">About me<br>I am Muhammad Bilal Haider (Bilal), a Software Engineering undergraduate at the University of Management and Technology (UMT), Lahore, focused on mobile application development and applied artificial intelligence. I enjoy turning real-world problems into clean, functional software—from building Flutter and Android apps like HostelMate and SN clinic  many more...  tools to exploring Python, FastAPI, React Native, and LLM-powered workflows. Alongside software engineering, I also create digital assets, branding visuals, and planners, and I value clear, modular code and continuous learning.</h2>
+<h2 data-importer="text" align="left">About me<br>I am Bilal from Okara BSSE (Software Engineering) student at University of Management and Technology(UMT) Lahore passionate about mobile app development (Flutter & Android), AI engineering, and building practical software solutions. </h2>
 
 ###
 
@@ -74,4 +74,4 @@
 <div data-importer="border">
   <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&theme=cobalt"  />
 </div>
-###
+
