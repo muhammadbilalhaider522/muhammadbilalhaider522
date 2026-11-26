@@ -6,7 +6,7 @@
 
 ###
 
-<h2 data-importer="text" align="left">About me<br></h2>
+<h2 data-importer="text" align="left">About me<br> Bilal Haider | Software Engineering @ UMT Lahore | From Okara | Building Mobile Apps, Applied AI & Machine Learning solutions. </h2>
 
 ###
 
