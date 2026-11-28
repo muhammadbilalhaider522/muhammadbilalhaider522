@@ -6,8 +6,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=550&lines=Welcome+to+my+GitHub!;Building+projects+and+learning+daily;Turning+ideas+into+code" alt="Typing SVG" />
 
-![Software Developer](https://shields.io)
-
+![Software Developer](https://img.shields.io/badge/Software-Developer-0EA5E9?style=for-the-badge)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Bilal008-alt&color=7C3AED&style=for-the-badge)
 
