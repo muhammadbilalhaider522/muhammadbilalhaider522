@@ -5,10 +5,10 @@
 ### Software Developer | Problem Solver | Lifelong Learner
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=550&lines=Welcome+to+my+GitHub!;Building+projects+and+learning+daily;Turning+ideas+into+code" alt="Typing SVG" />
-
+![Developer](https://img.shields.io/badge/Developer-Software-0EA5E9?style=for-the-badge)
 ![Profile Views](https://komarev.com/ghpvc/?username=Bilal008-alt&color=7C3AED&style=for-the-badge)
 
-![Developer](https://img.shields.io/badge/Developer-Software-0EA5E9?style=for-the-badge)
+
 ![Theme](https://img.shields.io/badge/Theme-Dark%20Neon-9333EA?style=for-the-badge)
 
 </div>
