@@ -1,9 +1,17 @@
-<h1 data-importer="text" align="left">Hello World!!</h1>
+<div align="center">
 
-###
+# 💜 Hi, I'm Muhammad Bilal Haider
 
-<p data-importer="text" align="left">I am Muhammad Bilal Haider from Okara , a Software Engineering undergraduate at the University of Management and Technology (UMT), Lahore, focused on mobile application development and applied artificial intelligence.</p>
+### Software Developer | Problem Solver | Lifelong Learner
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=550&lines=Welcome+to+my+GitHub!;Building+projects+and+learning+daily;Turning+ideas+into+code" alt="Typing SVG" />
+
+![Profile Views](https://komarev.com/ghpvc/?username=Bilal008-alt&color=7C3AED&style=for-the-badge)
+
+![Developer](https://img.shields.io/badge/Developer-Software-0EA5E9?style=for-the-badge)
+![Theme](https://img.shields.io/badge/Theme-Dark%20Neon-9333EA?style=for-the-badge)
+
+</div>
 ###
 
 <h2 data-importer="text" align="left">About me<br> Bilal Haider | Software Engineering @ UMT Lahore | From Okara | Building Mobile Apps, Applied AI & Machine Learning solutions. </h2>
