@@ -12,7 +12,7 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=Bilal008-alt&color=7C3AED&style=for-the-badge)
 
 
-![Theme](https://img.shields.io/badge/Theme-Dark%20Neon-9333EA?style=for-the-badge)
+
 
 </div>
 
